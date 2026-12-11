@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# capturas y reportes de los chequeos de diseño (taste / impeccable)
+/shots/
+/.taste-skill/
+/.impeccable/review/
+
+# documentos internos del cliente
+/Brief - Acupuntura T.A.C.pdf
+/datos.md
+/prompt.md

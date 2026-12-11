@@ -1,0 +1,59 @@
+/* Acupuntura T.A.C.: la paleta dealt (start.mjs css --page service --palette clay-pine --type hanken)
+   y el CSS de página que el kit no trae. Va después de los estilos del kit. */
+:root {
+  --p-bg: #efe9e0; --p-surface: #e2d9cb; --p-ink: #22261f; --p-muted: #5a5c53;
+  --p-accent: #2e5b44; --p-accent-ink: #ffffff; --p-action: #2e5b44; --p-action-ink: #ffffff;
+  --p-inv-bg: #22261f; --p-inv-surface: #2e322a; --p-inv-ink: #efe9e0; --p-inv-muted: #a19e96;
+  --p-inv-accent: #efe9e0; --p-inv-accent-ink: #22261f; --p-inv-action: #efe9e0; --p-inv-action-ink: #22261f;
+  --font-display: "Hanken Grotesk", system-ui, sans-serif;
+  --font-text: "Hanken Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.038em;
+}
+
+::selection { background: color-mix(in oklab, var(--p-accent) 22%, transparent); }
+
+/* Lo que soluciona: las doce dolencias como pequeñas tarjetas, el ícono en el verde de la marca */
+.conds { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3); align-content: start; }
+.cond { display: flex; align-items: center; gap: var(--s-4); min-height: 72px; padding: var(--s-3) var(--s-4); border-radius: var(--r-md); background: var(--surface); }
+.cond__icon { flex: none; width: 32px; height: 32px; color: var(--accent); }
+.cond__name { font-size: 16px; line-height: 1.35; font-weight: 500; }
+@media (max-width: 639px) { .cond { min-height: 64px; gap: var(--s-3); padding: var(--s-3); } .cond__icon { width: 28px; height: 28px; } }
+
+/* los estudios: tres columnas con el tema, el resultado y la fuente */
+.studies { list-style: none; margin: 0; padding: 0; row-gap: var(--s-6); }
+.studies > li { display: grid; gap: var(--s-2); align-content: start; }
+.studies__name { font: 500 var(--t-card)/1.3 var(--font-text); margin: 0; }
+.studies__src { font-size: var(--t-small); color: var(--muted); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; justify-self: start; }
+.studies__src:hover { color: var(--ink); text-decoration-color: currentColor; }
+@media (max-width: 639px) { .studies__src { display: inline-flex; align-items: center; min-height: 44px; } }
+
+/* la foto ancha al pie de Estudios y de Técnicas: toma lo que la pantalla deja libre */
+.band { margin-top: var(--s-7); min-height: 200px; }
+
+/* la invitación al pie de una columna de texto */
+.nosotros__cta, .sesion__cta { margin-top: var(--s-6); }
+
+/* Testimonios: tres citas bajo la frase del momento */
+#testimonios .quotes { margin-top: var(--s-8); }
+#testimonios .quote { margin: 0; display: grid; gap: var(--s-5); align-content: start; }
+#testimonios .quote blockquote { margin: 0; font-size: var(--t-lead); line-height: 1.45; letter-spacing: -0.01em; }
+#testimonios .person__name { display: block; font-weight: 500; }
+#testimonios .person__role { display: block; color: var(--muted); }
+#testimonios .avatar { background: var(--p-bg); color: var(--accent); }
+
+
+
+/* Productos: en el celular, una tarjeta por fila */
+@media (max-width: 639px) { #productos .grid > .tile { grid-column: 1 / -1; } }
+
+/* Tu primera sesión en el celular: el momento queda quieto (los tres pasos uno debajo del otro) y su
+   sección ocupa dos pantallas enteras, para que no asome el comienzo de Productos */
+@media (max-width: 639px) {
+  main > #sesion[data-moment]:not(.is-live) { min-height: calc(2 * 100svh); }
+  #sesion:not(.is-live) .mo-pc__visual > img { aspect-ratio: 5 / 4; max-height: none; }
+}
+
+/* Tu primera sesión: el título arriba, a la misma altura que el de las demás secciones */
+main > #sesion[data-moment].is-live > .mo-pc__grid { align-content: start; padding-top: calc(var(--nav, 72px) + var(--padt) - 72px); }

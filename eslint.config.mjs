@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // El kit de taste (archivos estáticos copiados, no se editan) y sus carpetas de trabajo.
+    "public/assets/**",
+    ".taste-skill/**",
+    "shots/**",
   ]),
 ]);
 
