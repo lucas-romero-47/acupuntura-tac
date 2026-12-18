@@ -26,7 +26,7 @@ export function Section({
     <section
       id={id}
       aria-labelledby={labelledBy}
-      className={`section relative flex flex-col pt-(--padt) pb-(--padb) sm:min-h-svh xl:h-svh xl:min-h-0 ${ground} ${className}`}
+      className={`section relative flex flex-col pt-(--padt) pb-(--padb) sm:min-h-svh ${ground} ${className}`}
     >
       <span
         aria-hidden="true"
