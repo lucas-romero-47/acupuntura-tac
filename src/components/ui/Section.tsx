@@ -31,7 +31,7 @@ export function Section({
       <span
         aria-hidden="true"
         data-meridian-point
-        className="pointer-events-none absolute top-[calc(var(--padt)+var(--t-h2)*0.55)] left-(--meridian-x) z-[2] hidden size-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full border border-hairline bg-bg transition-colors duration-500 after:absolute after:inset-0 after:rounded-full after:bg-accent after:opacity-0 lg:block [&.is-on]:border-accent [&.is-on]:bg-accent motion-safe:[&.is-on]:after:animate-breathe"
+        className="pointer-events-none absolute top-[calc(var(--padt)+var(--t-h2)*0.55)] left-(--meridian-x) z-[2] hidden size-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full border border-hairline bg-bg transition-colors duration-500 after:absolute after:inset-0 after:rounded-full after:bg-gold after:opacity-0 lg:block [&.is-on]:border-gold-ink [&.is-on]:bg-gold motion-safe:[&.is-on]:after:animate-breathe"
       />
       <div className={`${wrapClass} flex-1 ${wrapClassName}`}>{children}</div>
     </section>

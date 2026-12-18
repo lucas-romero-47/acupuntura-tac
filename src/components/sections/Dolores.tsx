@@ -34,7 +34,7 @@ export function Dolores() {
               style={{ "--i": 2 + i } as CSSProperties}
               className="group flex gap-4 rounded-md bg-bg p-4 tall:gap-5 tall:p-5"
             >
-              <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-surface text-accent transition-colors duration-200 ease-ui group-hover:bg-accent group-hover:text-accent-ink tall:size-12">
+              <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-surface text-gold-ink transition-colors duration-200 ease-ui group-hover:bg-accent group-hover:text-accent-ink tall:size-12">
                 <Icon aria-hidden="true" className="size-5 tall:size-6" strokeWidth={1.75} />
               </span>
               <div>

@@ -9,14 +9,36 @@ type LogoProps = {
 
 export function Logo({ tone = "light", className = "", loading }: LogoProps) {
   const file = tone === "dark" ? "isologotipo-horizontal-oscuro" : "isologotipo-horizontal-claro";
+  if (tone === "dark") {
+    return (
+      <Image
+        src={`/brand/${file}.svg`}
+        alt={site.name}
+        width={4636}
+        height={1644}
+        loading={loading}
+        className={`h-16 w-auto sm:h-20 ${className}`}
+      />
+    );
+  }
   return (
-    <Image
-      src={`/brand/${file}.svg`}
-      alt={site.name}
-      width={1414}
-      height={318}
-      loading={loading}
-      className={`h-9 w-auto sm:h-10 ${className}`}
-    />
+    <>
+      <Image
+        src="/brand/isotipo-claro.svg"
+        alt={site.name}
+        width={730}
+        height={1237}
+        loading={loading}
+        className={`h-11 w-auto sm:hidden ${className}`}
+      />
+      <Image
+        src={`/brand/${file}.svg`}
+        alt={site.name}
+        width={4636}
+        height={1644}
+        loading={loading}
+        className={`hidden h-14 w-auto sm:block ${className}`}
+      />
+    </>
   );
 }

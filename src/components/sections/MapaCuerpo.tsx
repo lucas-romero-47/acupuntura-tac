@@ -60,8 +60,8 @@ export function MapaCuerpo() {
               >
                 <span
                   aria-hidden="true"
-                  className={`relative size-3.5 rounded-full border-2 border-accent transition-[background-color,scale] duration-200 ease-ui group-hover:scale-125 after:absolute after:inset-0 after:rounded-full after:bg-accent after:opacity-0 ${
-                    on ? "scale-125 bg-accent motion-safe:after:animate-breathe" : "bg-bg"
+                  className={`relative size-3.5 rounded-full border-2 border-gold-ink transition-[background-color,scale] duration-200 ease-ui group-hover:scale-125 after:absolute after:inset-0 after:rounded-full after:bg-gold after:opacity-0 ${
+                    on ? "scale-125 bg-gold motion-safe:after:animate-breathe" : "bg-bg"
                   }`}
                 />
                 <span
@@ -86,7 +86,7 @@ export function MapaCuerpo() {
               const Icon = icons[g.icon];
               return (
                 <li key={g.icon} className="flex gap-4 tall:gap-5">
-                  <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-bg text-accent tall:size-12">
+                  <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-bg text-gold-ink tall:size-12">
                     <Icon aria-hidden="true" className="size-5 tall:size-6" strokeWidth={1.75} />
                   </span>
                   <div>

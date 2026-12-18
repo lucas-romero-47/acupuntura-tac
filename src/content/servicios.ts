@@ -6,19 +6,19 @@ export const servicios = {
   tecnicas: [
     {
       title: "Agujas con el método del Maestro Tung",
-      text: "Agujas finas en puntos alejados de la zona que duele. Con la craneopuntura, son la T y la C de T.A.C.",
+      text: "Este método trabaja de forma distal con respecto a la zona del dolor, como también la craneopuntura, que tiene un mapa reflejo en toda la cabeza.",
     },
     {
       title: "Auriculoterapia en la oreja",
-      text: "Trabajamos puntos de la oreja dentro de la misma sesión. Es la A de T.A.C.",
+      text: "Trabajamos puntos de la oreja dentro de la misma sesión.",
     },
     {
       title: "Moxibustión para dar calor",
-      text: "Quemamos moxa, una hierba seca, cerca de la piel para calentar la zona. Suele ir al comienzo.",
+      text: "Es para desbloquear las zonas de dolor. Prendemos el cigarrillo de moxa, una hierba de origen chino que emite un calor que calienta la zona del dolor y la libera de ese proceso que daña la circulación de energía.",
     },
     {
       title: "Ventosas o quiropraxia para cerrar",
-      text: "Las ventosas hacen succión sobre el músculo; la quiropraxia trabaja la articulación. Con una de las dos terminamos.",
+      text: "Las ventosas realizan una succión de la piel que libera el músculo de toxinas y de sangre estancada, logrando una oxigenación en la zona. Con la quiropraxia trabajamos para descomprimir la columna cervical, torácica y lumbar, las articulaciones y las extremidades inferiores y superiores, liberando el cuerpo de la compresión de la columna.",
     },
   ] satisfies Tecnica[],
 } as const;

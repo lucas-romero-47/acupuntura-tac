@@ -40,7 +40,7 @@ export function Preguntas() {
               {item.q}
               <Plus
                 aria-hidden="true"
-                className="size-5 shrink-0 text-accent transition-transform duration-300 ease-ui group-open:rotate-45"
+                className="size-5 shrink-0 text-gold-ink transition-transform duration-300 ease-ui group-open:rotate-45"
                 strokeWidth={1.75}
               />
             </summary>

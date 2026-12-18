@@ -4,24 +4,26 @@
 @source not "../../shots";
 
 @theme {
-  --color-bg: #f6f5f0;
-  --color-surface: #e9eee8;
-  --color-ink: #14261c;
-  --color-muted: #5b685e;
-  --color-hairline: rgb(20 38 28 / 0.14);
-  --color-accent: #0d5730;
-  --color-accent-hover: #0e4b2b;
-  --color-accent-ink: #f6f5f0;
-  --color-yang: #119c50;
-  --color-inv-bg: #14261c;
-  --color-inv-surface: #213228;
-  --color-inv-ink: #f6f5f0;
-  --color-inv-muted: #98a098;
-  --color-inv-hairline: rgb(246 245 240 / 0.18);
-  --color-inv-hover: #dcdfda;
+  --color-bg: #f7f3ea;
+  --color-surface: #efe8da;
+  --color-ink: #181614;
+  --color-muted: #6b645b;
+  --color-hairline: rgb(24 22 20 / 0.14);
+  --color-accent: #181614;
+  --color-accent-hover: #3b352f;
+  --color-accent-ink: #f7f3ea;
+  --color-gold: #ddba64;
+  --color-gold-hover: #e6c97f;
+  --color-gold-ink: #7d5f17;
+  --color-inv-bg: #181614;
+  --color-inv-surface: #24211e;
+  --color-inv-ink: #f7f3ea;
+  --color-inv-muted: #a69f94;
+  --color-inv-hairline: rgb(247 243 234 / 0.18);
+  --color-inv-hover: #e9e1cf;
 
-  --font-display: var(--font-jost), system-ui, sans-serif;
-  --font-text: var(--font-jost), system-ui, sans-serif;
+  --font-display: var(--font-montserrat), system-ui, sans-serif;
+  --font-text: var(--font-montserrat), system-ui, sans-serif;
 
   --text-label: 13px;
   --text-small: 14px;
@@ -89,7 +91,7 @@
   --t-card: 18px;
   --t-h3: 24px;
   --t-h2: clamp(30px, 1.72vw + 23.3px, 48px);
-  --t-h1: clamp(40px, 3.048vw + 28.11px, 72px);
+  --t-h1: clamp(36px, 2.4vw + 25.4px, 60px);
 
   --s-1: 4px;
   --s-2: 8px;
@@ -108,8 +110,8 @@
   --surface: var(--color-surface);
   --ink: var(--color-ink);
   --muted: var(--color-muted);
-  --display-weight: 400;
-  --display-tracking: -0.025em;
+  --display-weight: 800;
+  --display-tracking: -0.02em;
 }
 
 @media (max-width: 639px) {
@@ -155,9 +157,14 @@
   h2,
   h3 {
     font-family: var(--font-display);
-    font-weight: 400;
+    font-weight: var(--display-weight);
+    line-height: 1.1;
     letter-spacing: var(--display-tracking);
     text-wrap: balance;
+  }
+  h3 {
+    font-weight: 600;
+    line-height: 1.2;
   }
   :focus-visible {
     outline: 2px solid var(--color-accent);

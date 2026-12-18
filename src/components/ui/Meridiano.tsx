@@ -62,7 +62,7 @@ export function Meridiano() {
       <div
         ref={fill}
         style={{ transform: "scaleY(0)" }}
-        className="h-full w-full origin-top bg-accent motion-safe:transition-transform motion-safe:duration-150 motion-safe:ease-linear"
+        className="h-full w-full origin-top bg-gold motion-safe:transition-transform motion-safe:duration-150 motion-safe:ease-linear"
       />
     </div>
   );

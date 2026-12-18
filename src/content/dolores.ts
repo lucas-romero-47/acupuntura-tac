@@ -1,6 +1,6 @@
 export const dolores = {
   heading: "Dolores que trabajamos",
-  lead: "La mayoría llega después de probar con médicos, kinesiología o analgésicos sin un alivio que dure. Estos son los motivos de consulta más frecuentes.",
+  lead: "En casi todos los casos, los pacientes llegan al no encontrar alivio ni resolver sus dolores con médicos y/o kinesiólogos, ni con la ingesta de analgésicos en cantidad. Nosotros resolvemos estas patologías sin medicaciones y en pocas sesiones. Estos son los motivos de consulta más frecuentes.",
   grupos: [
     { icon: "espalda", title: "Espalda", items: "Dolores cervicales, dorsales, lumbares y costales" },
     { icon: "articulaciones", title: "Articulaciones", items: "Hombro congelado, rodilla, articulación de la mandíbula y artritis" },
@@ -11,7 +11,7 @@ export const dolores = {
       icon: "digestion",
       title: "Digestión",
       items:
-        "Digestión lenta, acidez, reflujo gástrico, gastritis, cólicos, inflamación, colon irritable, diarrea, estreñimiento, hemorroides, falta de apetito, hígado graso, exceso de hígado y piedras en la vesícula",
+        "Digestión lenta, acidez, reflujo gástrico, gastritis, cólicos, inflamación, colon irritable, diarrea, estreñimiento, hemorroides, falta de apetito, hígado graso y piedras en la vesícula",
     },
     { icon: "mujer", title: "Salud de la mujer", items: "Metrorragia, dismenorrea, amenorrea, infertilidad y otros trastornos menstruales" },
     { icon: "circulacion", title: "Circulación y metabolismo", items: "Cansancio de piernas, presión arterial y diabetes" },

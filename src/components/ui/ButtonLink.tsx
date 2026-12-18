@@ -9,11 +9,11 @@ type ButtonLinkProps = {
 };
 
 const base =
-  "inline-flex min-h-11 items-center justify-center rounded-btn px-5 text-body font-medium transition-[background-color,border-color,transform] duration-[120ms] ease-ui hover:-translate-y-px hover:duration-150 active:translate-y-px active:scale-[.985] active:duration-[90ms]";
+  "inline-flex min-h-11 items-center justify-center rounded-btn px-5 py-2 text-center text-body font-medium transition-[background-color,border-color,transform] duration-[120ms] ease-ui hover:-translate-y-px hover:duration-150 active:translate-y-px active:scale-[.985] active:duration-[90ms]";
 
 const tones = {
   light: "bg-accent text-accent-ink hover:bg-accent-hover",
-  dark: "bg-inv-ink text-ink hover:bg-inv-hover",
+  dark: "bg-gold text-ink hover:bg-gold-hover",
 } as const;
 
 export function ButtonLink({

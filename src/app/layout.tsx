@@ -1,10 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Jost } from "next/font/google";
+import { Montserrat } from "next/font/google";
 import { site } from "@/content/site";
 import "./globals.css";
 
-const jost = Jost({
-  variable: "--font-jost",
+const montserrat = Montserrat({
+  variable: "--font-montserrat",
   subsets: ["latin"],
   display: "swap",
 });
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f6f5f0",
+  themeColor: "#f7f3ea",
   viewportFit: "cover",
 };
 
@@ -42,7 +42,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       data-type="service"
       data-radius="soft"
       data-buttons="solid"
-      className={`${jost.variable} antialiased`}
+      className={`${montserrat.variable} antialiased`}
       suppressHydrationWarning
     >
       <head>

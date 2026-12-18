@@ -17,7 +17,7 @@ export function Hero() {
       <div className={`${wrapClass} flex flex-1 flex-col`}>
         <div className="hero-text hero-split flex flex-col gap-8 md:grid md:flex-1 md:grid-cols-12 md:gap-x-(--gutter)">
           <div className="hero-copy md:col-span-6 md:self-center lg:col-span-5">
-            <h1 id="hero-h" className="text-h1 leading-[1.02] tracking-[-0.035em]">
+            <h1 id="hero-h" className="text-h1 leading-[1.1]">
               {hero.heading}
             </h1>
             <p data-enter-item style={{ "--i": 0 } as CSSProperties} className="mt-6 max-w-[42ch] text-lead leading-normal text-ink">
